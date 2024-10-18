@@ -1,1 +1,2 @@
-Welcome to the is373playwright wiki!
+# Persona
+NJIT student wishing to learn more about software development. They wish there was a site where basic important information could be found all in one area. They hope the site will have a guide on kernels, virtualization, containerization, and GitHub actions. 
